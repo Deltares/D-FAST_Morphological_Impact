@@ -42,9 +42,11 @@ jobs:
         # PyPI/OSV advisory DB. It is run via pipx so it is never added to the project's
         # own dependency graph. The job fails only when a real vulnerability is reported
         # (pip-audit exits non-zero). Git dependencies (e.g. dfastio) are not on PyPI and
-        # are filtered out by the `name==version` grep.
+        # are filtered out by the `name==version` grep. The frozen list is already the full
+        # pinned closure, so --no-deps --disable-pip audits the pins directly instead of
+        # re-resolving them on pipx's own Python (which may lack wheels, e.g. fiona on 3.14).
         run: |
           poetry run python -m pip freeze --exclude-editable \
             | grep -E '^[A-Za-z0-9_.-]+==' > "${RUNNER_TEMP}/pip-audit-reqs.txt"
           echo "Auditing $(wc -l < "${RUNNER_TEMP}/pip-audit-reqs.txt") pinned packages against the advisory DB"
-          pipx run pip-audit --requirement "${RUNNER_TEMP}/pip-audit-reqs.txt" --desc
+          pipx run pip-audit --requirement "${RUNNER_TEMP}/pip-audit-reqs.txt" --no-deps --disable-pip --desc
