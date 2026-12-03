@@ -26,6 +26,7 @@ Stichting Deltares. All rights reserved.
 INFORMATION
 This file is part of D-FAST Morphological Impact: https://github.com/Deltares/D-FAST_Morphological_Impact
 """
+
 import sys
 import traceback
 from functools import partial
@@ -213,7 +214,7 @@ class DialogView:
 
         # Update reach label
         self._reach.setCurrentText(reach.name)
-        
+
         # Refresh threshold and list of simulations
         self._update_qthreshold(self._view_model._qthreshold)
 
@@ -570,8 +571,7 @@ class DialogView:
             None
         """
         group_box = QGroupBox(gui_text("condition_group_name"), self._win)
-        group_box.setStyleSheet(
-            """
+        group_box.setStyleSheet("""
             QGroupBox {
                 border: 2px solid gray;
                 border-radius: 5px;
@@ -582,8 +582,7 @@ class DialogView:
                 subcontrol-position: top center; /* Position the title at the top-center */
                 padding: 0 3px; /* Add some padding */
             }
-        """
-        )
+        """)
         # Add widgets to the group box
 
         # Create a grid layout

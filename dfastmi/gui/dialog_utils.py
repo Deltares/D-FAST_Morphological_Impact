@@ -26,6 +26,7 @@ Stichting Deltares. All rights reserved.
 INFORMATION
 This file is part of D-FAST Morphological Impact: https://github.com/Deltares/D-FAST_Morphological_Impact
 """
+
 """
 This module provides validators and utilities for PyQt5 GUI applications.
 It also includes functions for handling fonts and querying text strings for GUI elements.

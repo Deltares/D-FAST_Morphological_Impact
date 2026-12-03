@@ -29,6 +29,7 @@ Stichting Deltares. All rights reserved.
 INFORMATION
 This file is part of D-FAST Morphological Impact: https://github.com/Deltares/D-FAST_Morphological_Impact
 """
+
 import math
 from typing import List, Tuple
 
@@ -50,7 +51,9 @@ def relax_factors(
         if q <= q_stagnant:
             lsigma[i] = 1.0
         else:
-            lsigma[i] = math.exp(-500 * celerity[i] * time_fractions_of_the_year[i] / nwidth)
+            lsigma[i] = math.exp(
+                -500 * celerity[i] * time_fractions_of_the_year[i] / nwidth
+            )
     rsigma = tuple(s for s in lsigma)
 
     return rsigma
@@ -75,7 +78,10 @@ def estimate_sedimentation_length(
     L : float
         The expected yearly impacted sedimentation length [m].
     """
-    sedimentation_length_contributions = [time_fractions_of_the_year[i] * celerity[i] for i in range(len(time_fractions_of_the_year))]
+    sedimentation_length_contributions = [
+        time_fractions_of_the_year[i] * celerity[i]
+        for i in range(len(time_fractions_of_the_year))
+    ]
     KM_TO_M = 1000
     return sum(sedimentation_length_contributions) * KM_TO_M
 

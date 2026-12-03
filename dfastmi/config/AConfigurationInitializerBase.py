@@ -26,6 +26,7 @@ Stichting Deltares. All rights reserved.
 INFORMATION
 This file is part of D-FAST Morphological Impact: https://github.com/Deltares/D-FAST_Morphological_Impact
 """
+
 from abc import ABC
 from configparser import ConfigParser
 from typing import Tuple
@@ -163,4 +164,6 @@ class AConfigurationInitializerBase(ABC):
         ------
         None
         """
-        self._slength = estimate_sedimentation_length(self.time_fractions_of_the_year, self.celerity)
+        self._slength = estimate_sedimentation_length(
+            self.time_fractions_of_the_year, self.celerity
+        )
