@@ -571,7 +571,7 @@ class DialogView:
             None
         """
         group_box = QGroupBox(gui_text("condition_group_name"), self._win)
-        group_box.setStyleSheet("""
+        group_box_style = """
             QGroupBox {
                 border: 2px solid gray;
                 border-radius: 5px;
@@ -582,7 +582,8 @@ class DialogView:
                 subcontrol-position: top center; /* Position the title at the top-center */
                 padding: 0 3px; /* Add some padding */
             }
-        """)
+        """
+        group_box.setStyleSheet(group_box_style)
         # Add widgets to the group box
 
         # Create a grid layout
