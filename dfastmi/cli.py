@@ -137,9 +137,7 @@ def _run_interactive_mode_once(
         return True
 
     celerity = [celerity_lw, celerity_hg, celerity_hg]
-    slength = dfastmi.kernel.core.estimate_sedimentation_length(
-        fraction_of_year, celerity
-    )
+    slength = dfastmi.kernel.core.estimate_sedimentation_length(fraction_of_year, celerity)
     if slength > 1:
         nlength = int(slength)
     else:

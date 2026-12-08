@@ -26,7 +26,6 @@ Stichting Deltares. All rights reserved.
 INFORMATION
 This file is part of D-FAST Morphological Impact: https://github.com/Deltares/D-FAST_Morphological_Impact
 """
-
 import math
 from dataclasses import dataclass, field
 from typing import Tuple

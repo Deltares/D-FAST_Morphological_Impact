@@ -27,6 +27,7 @@ INFORMATION
 This file is part of D-FAST Morphological Impact: https://github.com/Deltares/D-FAST_Morphological_Impact
 """
 
+
 from abc import ABC, abstractmethod
 from pathlib import Path
 from typing import List, Optional

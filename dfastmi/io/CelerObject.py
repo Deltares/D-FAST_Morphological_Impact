@@ -26,7 +26,6 @@ Stichting Deltares. All rights reserved.
 INFORMATION
 This file is part of D-FAST Morphological Impact: https://github.com/Deltares/D-FAST_Morphological_Impact
 """
-
 """
 Module for ICelerObject interface and CelerObject implementations
 
@@ -49,7 +48,6 @@ from dfastmi.kernel.typehints import Vector
 
 class ICelerObject(ABC, BaseModel):
     "Interface or abstract base class to the CelerObject."
-
     parent_reach: AReach = None
 
     @abstractmethod
