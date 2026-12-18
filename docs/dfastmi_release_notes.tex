@@ -5,7 +5,7 @@
 \newcommand{\dfmi}{\textrm{D-FAST~MI}\xspace}
 \newcommand{\dflowfm}{\textrm{D-Flow~FM}\xspace}
 \newcommand{\sobek}{\textrm{SOBEK}\xspace}
-\newcommand{\dfmiversion}{3.3.0}
+\newcommand{\dfmiversion}{3.3.1}
 
 \hypersetup
 {
@@ -66,6 +66,33 @@ The following documentation is distributed with this release:
 \section{Version \dfmiversion}
 
 \subsection{Key changes summary}
+This is a maintenance release of version 3.3.0.
+The key changes of this update are:
+
+\begin{itemize}
+\item The program is built with Python 3.12.
+\item Third-party packages have been updated.
+\item Installing from source now requires Python 3.11 or later. This does not affect users of the executable.
+\end{itemize}
+
+\subsection{Known issues}
+
+\begin{longtable}{l|l|p{8cm}}
+\caption{List of known issues} \\
+Issue & Type & Description \\ \hline
+\endfirsthead
+\multicolumn{3}{l}{\textsl{(continued from previous page)}} \\
+Issue & Type & Description \\ \hline
+\endhead
+\hline \multicolumn{3}{r}{\textsl{(continued on next page)}} \\
+\endfoot
+\endlastfoot
+DFAST-240 & Bug & Not all fields update properly when loading another configuration file \\
+\end{longtable}
+
+\section{Version 3.3.0}
+
+\subsection{Key changes summary}
 Release validated for all Rhine and Meuse branches including the Grensmaas.
 The key changes of this update are:
 
@@ -93,7 +120,7 @@ DFAST-240 & Bug & Not all fields update properly when loading another configurat
 An overview of all closed issues since the release of version 3.1.1 is given in the table below.
 
 \begin{longtable}{l|l|p{8cm}}
-\caption{List of resolved issues for version \dfmiversion} \\
+\caption{List of resolved issues for version 3.3.0} \\
 Issue & Type & Description \\ \hline
 \endfirsthead
 \multicolumn{3}{l}{\textsl{(continued from previous page)}} \\
